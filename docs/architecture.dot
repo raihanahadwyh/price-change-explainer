@@ -1,0 +1,53 @@
+// Source of docs/architecture.png. Rebuild: dot -Tpng -Gdpi=150 docs/architecture.dot -o docs/architecture.png
+digraph PCE {
+  rankdir=TB;
+  graph [fontname="Helvetica", fontsize=11, nodesep=0.35, ranksep=0.55, pad=0.3, bgcolor="white",
+         label="Price Change Explainer (Scenario 1): data flow from the legacy files to one answer", labelloc=t, fontsize=15];
+  node  [fontname="Helvetica", fontsize=10, shape=box, style="rounded,filled", fillcolor="#ffffff", color="#555555"];
+  edge  [fontname="Helvetica", fontsize=9, color="#555555"];
+
+  subgraph cluster_legacy {
+    label="Legacy system (read only, never changed)"; style="rounded,filled"; fillcolor="#eeeeee"; color="#999999";
+    sap  [label="SAP (Docker)\nCS03 / ME13 / MM03 screens\nno connection from this tool", fillcolor="#dddddd", style="rounded,dashed,filled"];
+    exp  [label="exports/\nSAP_EXPORT_BOM.csv\nSAP_EXPORT_COSTED_BOM.csv\nSAP_EXPORT_PRICE_CONDITIONS.csv\nSE16_MARA / LFA1 / TCURR.txt"];
+    cf   [label="company_files/\nprice_lists/*.xlsx (49, 4 layouts,\nsupplier remarks)\nOld Product Bom/*.xlsx (FY2025)"];
+    sap -> exp [label="EXPORT\nscreen", style=dashed];
+    {rank=same; exp; cf;}
+  }
+
+  subgraph cluster_code {
+    label="This project (src/)"; style="rounded,filled"; fillcolor="#e8f1fb"; color="#5b8ec9";
+    c1  [label="1  clean_sap_exports.py\nremove page furniture, parse\nSAP numbers and dates,\ncheck SAP control totals"];
+    c2  [label="2  clean_company_files.py\n4 layouts, supplier matching,\nyellow rows, cross-check\nevery price against SAP"];
+    c3  [label="3  compare.py\nold vs new cost per item,\ncontribution, price vs FX effect,\nlabel each 2026 remark"];
+    c4  [label="4  explain.py\nbuild AI input, call AI,\nCHECK answer, fallback,\nunexplained items, warnings", fillcolor="#fff4d6"];
+    pr  [label="prompts/explain_v1.txt", shape=note, fillcolor="#ffffff"];
+    app [label="5  app.py (Streamlit)\nfirst-run setup, product,\nchart, answer, data checks"];
+    lau [label="6  launcher.py\n127.0.0.1, free port,\nopens browser"];
+  }
+
+  ai   [label="OpenAI API\n(gpt-6-luna)\nuser's own key", shape=box, fillcolor="#fde2e2", color="#c0392b"];
+  user [label="Procurement user\n(browser on the same PC)", shape=box, fillcolor="#e3f4e3", color="#1e8449"];
+
+  subgraph cluster_store {
+    label="Work folder (%APPDATA%\\PriceChangeExplainer when installed)"; style="rounded,filled"; fillcolor="#f6f6f6"; color="#aaaaaa";
+    st  [label="settings.json\n(key, folders, model)", shape=cylinder];
+    dc  [label="data/clean, data/compare\n(CSV, rebuilt on load)", shape=cylinder];
+    lg  [label="data/answers/*.md\nlogs/ai_calls.jsonl", shape=cylinder];
+  }
+
+  exp -> c1 [label="read only"];
+  cf  -> c2 [label="read only"];
+  c1 -> c2 [label="vendors, SAP prices"];
+  c1 -> c3; c2 -> c3;
+  c3 -> dc [style=dotted, label="writes"];
+  c3 -> c4 [label="numbers + labelled remarks\n(all maths done in code)"];
+  pr -> c4 [style=dotted];
+  c4 -> ai [label="changed items + remark text\nas JSON in <data> (no key,\nno paths, no prices)"];
+  ai -> c4 [label="themes + remark ids + quotes\n(checked against the data)"];
+  c4 -> lg;
+  c4 -> app [label="answer with\nfile / sheet / row"];
+  st -> app [style=dotted, label="settings loader:\nenv vars, then settings.json"];
+  lau -> app [label="starts"];
+  app -> user [dir=both, label="http://127.0.0.1:8501"];
+}

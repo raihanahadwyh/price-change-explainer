@@ -1,0 +1,29 @@
+# Secrets
+.env
+*.key
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Required by SUBMISSION.md section 2 (Scenario 2 entries kept for completeness)
+node_modules/
+.nuxt/
+.output/
+.data/
+build/
+dist/
+*.exe
+*.sqlite
+*.db
+
+# The company's real files and the legacy system (only sample_data/ is committed)
+exports/
+company_files/
+!sample_data/exports/
+!sample_data/company_files/
+legacy-sap-image.tar
+
+# Work folders made by the app and the evaluation (rebuilt from the files at any time)
+data/

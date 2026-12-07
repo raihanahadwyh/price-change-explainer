@@ -1,0 +1,89 @@
+Bill of Material Listing - Material/Plant;;;;;;;
+Plant: 1000   BOM usage: 1 (Production);;;;;;;
+Run date: 01.12.2026  08:15:42   Page 1;;;;;;;
+;;;;;;;
+Product;Product description;Item;Component;Component description;Qty;UoM;Valid from
+-------;-------------------;----;---------;---------------------;---;---;----------
+000000000000200001;RICE COOKER 1.8L                        ;0010;000000000000100005;SILICONE SEAL RING                      ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0020;000000000000100006;NYLON HANDLE                            ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0030;000000000000100009;INNER POT STAINLESS 304                 ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0040;000000000000100012;COPPER HEATING COIL 1500W               ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0050;000000000000100013;ALUMINIUM HEAT PLATE                    ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0060;000000000000100014;NON-STICK COATED PAN                    ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0070;000000000000100017;HEATING ELEMENT MICA                    ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0080;000000000000100018;AIR FRYER BASKET                        ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0090;000000000000100021;THERMOSTAT 85C                          ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0100;000000000000100022;THERMAL FUSE 192C                       ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0110;000000000000100028;NTC TEMPERATURE SENSOR                  ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0120;000000000000100029;RELAY 16A                               ;1,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0130;000000000000100043;SCREW M4X12 PAN HEAD                    ;12,000;EA;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0140;000000000000100048;THERMAL PASTE                           ;3,000;G;01.01.2024
+000000000000200001;RICE COOKER 1.8L                        ;0150;000000000000100049;CERAMIC INSULATOR                       ;1,000;EA;01.01.2024
+*;;;Components for 000000000000200001:;15;;;
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0010;000000000000100001;PP HOUSING UPPER                        ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0020;000000000000100003;ABS CONTROL PANEL                       ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0030;000000000000100010;ALUMINIUM DIECAST BASE                  ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0040;000000000000100012;COPPER HEATING COIL 1500W               ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0050;000000000000100013;ALUMINIUM HEAT PLATE                    ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0060;000000000000100015;BRASS TERMINAL                          ;2,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0070;000000000000100017;HEATING ELEMENT MICA                    ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0080;000000000000100018;AIR FRYER BASKET                        ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0090;000000000000100021;THERMOSTAT 85C                          ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0100;000000000000100022;THERMAL FUSE 192C                       ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0110;000000000000100028;NTC TEMPERATURE SENSOR                  ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0120;000000000000100029;RELAY 16A                               ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0130;000000000000100038;USER MANUAL MULTILANG                   ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0140;000000000000100039;WARRANTY CARD                           ;1,000;EA;01.01.2024
+
+Bill of Material Listing - Material/Plant;;;;;;;
+Plant: 1000   BOM usage: 1 (Production);;;;;;;
+Run date: 01.12.2026  08:15:42   Page 2;;;;;;;
+;;;;;;;
+Product;Product description;Item;Component;Component description;Qty;UoM;Valid from
+-------;-------------------;----;---------;---------------------;---;---;----------
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0150;000000000000100040;POLYBAG LDPE                            ;1,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0160;000000000000100042;BARCODE STICKER                         ;2,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0170;000000000000100045;SELF TAP SCREW 3X10                     ;14,000;EA;01.01.2024
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0180;000000000000100049;CERAMIC INSULATOR                       ;1,000;EA;01.01.2024
+*;;;Components for 000000000000200003:;18;;;
+000000000000200004;AIR FRYER 4L                            ;0010;000000000000100006;NYLON HANDLE                            ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0020;000000000000100008;FAN BLADE 16IN                          ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0030;000000000000100011;STEEL WIRE GUARD                        ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0040;000000000000100013;ALUMINIUM HEAT PLATE                    ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0050;000000000000100018;AIR FRYER BASKET                        ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0060;000000000000100019;MESH FILTER                             ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0070;000000000000100021;THERMOSTAT 85C                          ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0080;000000000000100022;THERMAL FUSE 192C                       ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0090;000000000000100023;MOTOR 120W                              ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0100;000000000000100026;CAPACITOR 2.2UF                         ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0110;000000000000100028;NTC TEMPERATURE SENSOR                  ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0120;000000000000100029;RELAY 16A                               ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0130;000000000000100030;POWER CORD 3-PIN 1.5M                   ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0140;000000000000100031;INTERNAL WIRE HARNESS                   ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0150;000000000000100036;POLYFOAM INSERT                         ;1,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0160;000000000000100043;SCREW M4X12 PAN HEAD                    ;12,000;EA;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0170;000000000000100048;THERMAL PASTE                           ;3,000;G;01.01.2024
+000000000000200004;AIR FRYER 4L                            ;0180;000000000000100049;CERAMIC INSULATOR                       ;1,000;EA;01.01.2024
+*;;;Components for 000000000000200004:;18;;;
+
+Bill of Material Listing - Material/Plant;;;;;;;
+Plant: 1000   BOM usage: 1 (Production);;;;;;;
+Run date: 01.12.2026  08:15:42   Page 3;;;;;;;
+;;;;;;;
+Product;Product description;Item;Component;Component description;Qty;UoM;Valid from
+-------;-------------------;----;---------;---------------------;---;---;----------
+
+Bill of Material Listing - Material/Plant;;;;;;;
+Plant: 1000   BOM usage: 1 (Production);;;;;;;
+Run date: 01.12.2026  08:15:42   Page 4;;;;;;;
+;;;;;;;
+Product;Product description;Item;Component;Component description;Qty;UoM;Valid from
+-------;-------------------;----;---------;---------------------;---;---;----------
+
+Bill of Material Listing - Material/Plant;;;;;;;
+Plant: 1000   BOM usage: 1 (Production);;;;;;;
+Run date: 01.12.2026  08:15:42   Page 5;;;;;;;
+;;;;;;;
+Product;Product description;Item;Component;Component description;Qty;UoM;Valid from
+-------;-------------------;----;---------;---------------------;---;---;----------
+**;;;Total lines;51;;;

@@ -1,0 +1,5 @@
+{
+  "holdout_products": ["000000000000200002", "000000000000200006", "000000000000200009"],
+  "reason": "Kept unseen while building; used only in submission/evaluation.md",
+  "chosen_on": "2026-12-07"
+}

@@ -1,0 +1,35 @@
+# Builds the Windows installer when a version tag is pushed (git tag v1.0.0 && git push origin v1.0.0)
+# and attaches it to the GitHub Release for that tag.
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  windows-installer:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Inno Setup if missing
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
+
+      - name: Build installer (tests run first)
+        shell: pwsh
+        run: ./installer/build.ps1 -Version "${{ github.ref_name }}"
+
+      - name: Attach installer to the release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/PriceChangeExplainer-Setup-*.exe
+          generate_release_notes: true

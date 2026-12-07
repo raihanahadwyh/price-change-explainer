@@ -1,0 +1,89 @@
+Costed Bill of Material - current prices;;;;;;;;;
+Plant: 1000   Costing date: 01.12.2026;;;;;;;;;
+Run date: 01.12.2026  08:15:42   Page 1;;;;;;;;;
+;;;;;;;;;
+Product;Product description;Item;Component;Component description;Qty;UoM;Unit cost;Value;Crcy
+-------;-------------------;----;---------;---------------------;---;---;---------;-----;----
+000000000000200001;RICE COOKER 1.8L                        ;0010;000000000000100005;SILICONE SEAL RING                      ;1,000;EA;0,70012;0,7001;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0020;000000000000100006;NYLON HANDLE                            ;1,000;EA;1,09560;1,0956;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0030;000000000000100009;INNER POT STAINLESS 304                 ;1,000;EA;13,02820;13,0282;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0040;000000000000100012;COPPER HEATING COIL 1500W               ;1,000;EA;8,57547;8,5755;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0050;000000000000100013;ALUMINIUM HEAT PLATE                    ;1,000;EA;5,26440;5,2644;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0060;000000000000100014;NON-STICK COATED PAN                    ;1,000;EA;8,61133;8,6113;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0070;000000000000100017;HEATING ELEMENT MICA                    ;1,000;EA;6,54280;6,5428;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0080;000000000000100018;AIR FRYER BASKET                        ;1,000;EA;10,91120;10,9112;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0090;000000000000100021;THERMOSTAT 85C                          ;1,000;EA;2,54748;2,5475;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0100;000000000000100022;THERMAL FUSE 192C                       ;1,000;EA;0,78838;0,7884;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0110;000000000000100028;NTC TEMPERATURE SENSOR                  ;1,000;EA;0,73993;0,7399;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0120;000000000000100029;RELAY 16A                               ;1,000;EA;1,72500;1,7250;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0130;000000000000100043;SCREW M4X12 PAN HEAD                    ;12,000;EA;0,01888;0,2266;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0140;000000000000100048;THERMAL PASTE                           ;3,000;G;0,13589;0,4077;MYR
+000000000000200001;RICE COOKER 1.8L                        ;0150;000000000000100049;CERAMIC INSULATOR                       ;1,000;EA;0,43634;0,4363;MYR
+*;;;;Material cost 000000000000200001:;;;;61,6005;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0010;000000000000100001;PP HOUSING UPPER                        ;1,000;EA;2,23166;2,2317;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0020;000000000000100003;ABS CONTROL PANEL                       ;1,000;EA;1,52831;1,5283;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0030;000000000000100010;ALUMINIUM DIECAST BASE                  ;1,000;EA;7,81100;7,8110;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0040;000000000000100012;COPPER HEATING COIL 1500W               ;1,000;EA;8,57547;8,5755;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0050;000000000000100013;ALUMINIUM HEAT PLATE                    ;1,000;EA;5,26440;5,2644;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0060;000000000000100015;BRASS TERMINAL                          ;2,000;EA;0,49329;0,9866;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0070;000000000000100017;HEATING ELEMENT MICA                    ;1,000;EA;6,54280;6,5428;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0080;000000000000100018;AIR FRYER BASKET                        ;1,000;EA;10,91120;10,9112;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0090;000000000000100021;THERMOSTAT 85C                          ;1,000;EA;2,54748;2,5475;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0100;000000000000100022;THERMAL FUSE 192C                       ;1,000;EA;0,78838;0,7884;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0110;000000000000100028;NTC TEMPERATURE SENSOR                  ;1,000;EA;0,73993;0,7399;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0120;000000000000100029;RELAY 16A                               ;1,000;EA;1,72500;1,7250;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0130;000000000000100038;USER MANUAL MULTILANG                   ;1,000;EA;0,28941;0,2894;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0140;000000000000100039;WARRANTY CARD                           ;1,000;EA;0,05170;0,0517;MYR
+
+Costed Bill of Material - current prices;;;;;;;;;
+Plant: 1000   Costing date: 01.12.2026;;;;;;;;;
+Run date: 01.12.2026  08:15:42   Page 2;;;;;;;;;
+;;;;;;;;;
+Product;Product description;Item;Component;Component description;Qty;UoM;Unit cost;Value;Crcy
+-------;-------------------;----;---------;---------------------;---;---;---------;-----;----
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0150;000000000000100040;POLYBAG LDPE                            ;1,000;EA;0,09190;0,0919;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0160;000000000000100042;BARCODE STICKER                         ;2,000;EA;0,02752;0,0550;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0170;000000000000100045;SELF TAP SCREW 3X10                     ;14,000;EA;0,01110;0,1554;MYR
+000000000000200003;ELECTRIC KETTLE 1.7L                    ;0180;000000000000100049;CERAMIC INSULATOR                       ;1,000;EA;0,43634;0,4363;MYR
+*;;;;Material cost 000000000000200003:;;;;50,7320;MYR
+000000000000200004;AIR FRYER 4L                            ;0010;000000000000100006;NYLON HANDLE                            ;1,000;EA;1,09560;1,0956;MYR
+000000000000200004;AIR FRYER 4L                            ;0020;000000000000100008;FAN BLADE 16IN                          ;1,000;EA;4,07492;4,0749;MYR
+000000000000200004;AIR FRYER 4L                            ;0030;000000000000100011;STEEL WIRE GUARD                        ;1,000;EA;3,16365;3,1637;MYR
+000000000000200004;AIR FRYER 4L                            ;0040;000000000000100013;ALUMINIUM HEAT PLATE                    ;1,000;EA;5,26440;5,2644;MYR
+000000000000200004;AIR FRYER 4L                            ;0050;000000000000100018;AIR FRYER BASKET                        ;1,000;EA;10,91120;10,9112;MYR
+000000000000200004;AIR FRYER 4L                            ;0060;000000000000100019;MESH FILTER                             ;1,000;EA;1,44884;1,4488;MYR
+000000000000200004;AIR FRYER 4L                            ;0070;000000000000100021;THERMOSTAT 85C                          ;1,000;EA;2,54748;2,5475;MYR
+000000000000200004;AIR FRYER 4L                            ;0080;000000000000100022;THERMAL FUSE 192C                       ;1,000;EA;0,78838;0,7884;MYR
+000000000000200004;AIR FRYER 4L                            ;0090;000000000000100023;MOTOR 120W                              ;1,000;EA;17,03440;17,0344;MYR
+000000000000200004;AIR FRYER 4L                            ;0100;000000000000100026;CAPACITOR 2.2UF                         ;1,000;EA;0,38223;0,3822;MYR
+000000000000200004;AIR FRYER 4L                            ;0110;000000000000100028;NTC TEMPERATURE SENSOR                  ;1,000;EA;0,73993;0,7399;MYR
+000000000000200004;AIR FRYER 4L                            ;0120;000000000000100029;RELAY 16A                               ;1,000;EA;1,72500;1,7250;MYR
+000000000000200004;AIR FRYER 4L                            ;0130;000000000000100030;POWER CORD 3-PIN 1.5M                   ;1,000;EA;3,28042;3,2804;MYR
+000000000000200004;AIR FRYER 4L                            ;0140;000000000000100031;INTERNAL WIRE HARNESS                   ;1,000;EA;1,67611;1,6761;MYR
+000000000000200004;AIR FRYER 4L                            ;0150;000000000000100036;POLYFOAM INSERT                         ;1,000;EA;0,93595;0,9359;MYR
+000000000000200004;AIR FRYER 4L                            ;0160;000000000000100043;SCREW M4X12 PAN HEAD                    ;12,000;EA;0,01888;0,2266;MYR
+000000000000200004;AIR FRYER 4L                            ;0170;000000000000100048;THERMAL PASTE                           ;3,000;G;0,13589;0,4077;MYR
+000000000000200004;AIR FRYER 4L                            ;0180;000000000000100049;CERAMIC INSULATOR                       ;1,000;EA;0,43634;0,4363;MYR
+*;;;;Material cost 000000000000200004:;;;;56,1390;MYR
+
+Costed Bill of Material - current prices;;;;;;;;;
+Plant: 1000   Costing date: 01.12.2026;;;;;;;;;
+Run date: 01.12.2026  08:15:42   Page 3;;;;;;;;;
+;;;;;;;;;
+Product;Product description;Item;Component;Component description;Qty;UoM;Unit cost;Value;Crcy
+-------;-------------------;----;---------;---------------------;---;---;---------;-----;----
+
+Costed Bill of Material - current prices;;;;;;;;;
+Plant: 1000   Costing date: 01.12.2026;;;;;;;;;
+Run date: 01.12.2026  08:15:42   Page 4;;;;;;;;;
+;;;;;;;;;
+Product;Product description;Item;Component;Component description;Qty;UoM;Unit cost;Value;Crcy
+-------;-------------------;----;---------;---------------------;---;---;---------;-----;----
+
+Costed Bill of Material - current prices;;;;;;;;;
+Plant: 1000   Costing date: 01.12.2026;;;;;;;;;
+Run date: 01.12.2026  08:15:42   Page 5;;;;;;;;;
+;;;;;;;;;
+Product;Product description;Item;Component;Component description;Qty;UoM;Unit cost;Value;Crcy
+-------;-------------------;----;---------;---------------------;---;---;---------;-----;----
+**;;;;Total lines;51;;;;
