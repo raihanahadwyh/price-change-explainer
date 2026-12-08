@@ -16,8 +16,7 @@ By **RAIHANAH ADAWIYAH BINTI SHAHARUDDIN** · Capstone 1, Scenario 1 · Licence:
 
 ## Demo video
 
-<!-- Drag your .mp4 (3 minutes or less, under 10 MB) into this README on GitHub; the link it creates goes here. -->
-https://github.com/raihanahadwyh/price-change-explainer/releases/download/v1.0.0/demo.mp4
+[▶ Watch the demo video (MP4)](https://github.com/raihanahadwyh/price-change-explainer/releases/download/v1.0.0/demo.mp4)
 
 ## Who uses it and what it does
 
