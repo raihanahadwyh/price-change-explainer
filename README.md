@@ -13,12 +13,12 @@ By **RAIHANAH ADAWIYAH BINTI SHAHARUDDIN** · Capstone 1, Scenario 1 · Licence:
 > manager keeps the Excel price lists, and this tool finds the reasons behind a price change.
 > If your company is **ready to adopt a new supplier price submission system**, go to
 > [Price change explainer extended](https://github.com/raihanahadwyh/price-change-explainer-extended) (Scenario 2).
-
+<!--
 ## Demo video
 
 <!-- Drag your .mp4 (3 minutes or less, under 10 MB) into this README on GitHub; the link it creates goes here. -->
 VIDEO LINK HERE
-
+-->
 ## Who uses it and what it does
 
 **Procurement staff** who get a question from sales or a distributor such as *"Why is the Rice Cooker 1.8L 6% dearer?"*
