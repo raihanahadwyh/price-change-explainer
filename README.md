@@ -16,7 +16,7 @@ By **RAIHANAH ADAWIYAH BINTI SHAHARUDDIN** · Capstone 1, Scenario 1 · Licence:
 
 ## Demo video
 
-[▶ Watch the demo video (MP4)](https://github.com/raihanahadwyh/price-change-explainer/releases/download/v1.0.0/demo.mp4)
+https://github.com/user-attachments/assets/89c52b15-a473-49e3-939c-c366115285d5
 
 ## Who uses it and what it does
 
